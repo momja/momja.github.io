@@ -11,3 +11,4 @@ cp -r favicon/144x144.png static/favicon.png
 cp -r rss.xml static/rss.xml
 
 echo "Website is published locally at file://$(dirname $(realpath "$0"))/static/index.html"
+mkdir -p static/exhibit_landing/art && cp src/exhibit_landing/art/exhibit.svg static/exhibit_landing/art/
