@@ -1,0 +1,105 @@
+<!doctype html>
+<html lang="en">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; img-src data:; style-src 'unsafe-inline'; script-src 'unsafe-inline'">
+<title>Focus timer</title>
+<link rel="icon" href="data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAxNiAxNiIgc2hhcGUtcmVuZGVyaW5nPSJjcmlzcEVkZ2VzIj48cGF0aCBkPSJNMCAwaDE2djE2aC0xNnoiIGZpbGw9IiMxZjJhMWMiLz48cGF0aCBkPSJNMSAxaDh2NmgtM3YyaDF2MmgtNHYtMmgxdi0yaC0zeiIgZmlsbD0iI2Q5NDMyYiIvPjxwYXRoIGQ9Ik0xMCA1aDV2MTBoLTV6IiBmaWxsPSIjMmY2ZmM0Ii8+PHBhdGggZD0iTTEgOGgydjFoLTF2M2g2di0zaC0xdi0xaDJ2N2gtOHoiIGZpbGw9IiNmMmI2M2MiLz48cGF0aCBkPSJNMTAgMWg1djNoLTV6IiBmaWxsPSIjZjZlZmRjIi8+PC9zdmc+">
+<style>
+  * { box-sizing: border-box }
+  body {
+    background: linear-gradient(135deg,#ffb38b,#ffa07c); color: #59241e; text-align: center;
+    margin: 0; display: grid; min-height: 100svh; place-items: center;
+    font: 600 min(4.6vmin, 21px)/1.25 system-ui, sans-serif;
+  }
+  main { width: min(95vmin, 460px) }
+  h1 { font: bold 1.65em/1 Georgia, serif; letter-spacing: -.045em; margin: 0 }
+  .face {
+    position: relative; width: 54%; aspect-ratio: 1; margin: 5% auto; display: grid; place-items: center;
+    border-radius: 50%; --progress: 0;
+    background:
+      radial-gradient(closest-side,#ffbc92 70%,#ffb388 76%,transparent 77%),
+      conic-gradient(#ffc5a9dc calc(var(--progress)*100%), transparent 0),
+      repeating-conic-gradient(from -1deg,#873424 0 2deg,transparent 2deg 30deg),
+      radial-gradient(closest-side,#ffb388 85%,transparent 86%),
+      repeating-conic-gradient(from -.65deg,#aa4b32 0 1.3deg,#ffb589 1.4deg 6deg);
+    box-shadow: 0 0 0 .18em #ffc19a, 0 .28em .05em .15em #d47656, 0 .55em .8em #67221938;
+  }
+  .face::after {
+    content: ""; position: absolute; inset: -2%;
+    background: radial-gradient(circle at 50% 3%,#fff2b6 1.6%,#782e20 1.8% 3%,transparent 3.3%);
+    transform: rotate(calc(var(--progress) * 1turn));
+  }
+  output { font: bold 2.65em Georgia,serif; letter-spacing: -.04em; font-variant-numeric: tabular-nums }
+  button { font: inherit; color: inherit; background: none; cursor: pointer; border: 0; border-radius: 2em; padding: .58em 1em }
+  button:hover { background: #59241e19 }
+  :focus-visible { outline: 2px solid; outline-offset: 2px }
+  .duration { font-size: .85em; margin-bottom: .9em }
+  [aria-pressed=true] { background: #fff2dc }
+  #start { color: #fff2dc; background: #782e20; min-width: 45%; box-shadow: 0 .16em #53211b }
+  #start:hover { background: #59241e }
+  #start:active { transform: translateY(.12em); box-shadow: 0 .04em #53211b }
+  #start:focus-visible { outline-color: #59241e }
+  #reset { border: 1px solid }
+</style>
+<main>
+  <h1>Focus timer</h1>
+  <div class="face"><output role="timer" aria-live="off">25:00</output></div>
+  <div class="duration" role="group" aria-label="Session length">
+    <button aria-pressed="false">5 min</button>
+    <button aria-pressed="true">25 min</button>
+    <button aria-pressed="false">50 min</button>
+  </div>
+  <button id="start">Start focus</button>
+  <button id="reset">Reset</button>
+</main>
+<script>
+  const clock = document.querySelector("output");
+  const start = document.querySelector("#start");
+  const choices = document.querySelectorAll(".duration button");
+  let duration = 25 * 60000;
+  let remaining = duration;
+  let interval, deadline;
+
+  function render() {
+    const seconds = Math.ceil(remaining / 1000);
+    clock.value = [Math.floor(seconds / 60), seconds % 60].map(n => String(n).padStart(2, "0")).join(":");
+    clock.parentElement.style.setProperty("--progress", 1 - remaining / duration);
+    document.title = remaining ? clock.value + " · Focus timer" : "Time’s up!";
+    document.querySelector("h1").textContent = remaining ? "Focus timer" : "Time’s up!";
+    start.textContent = interval ? "Pause" : remaining && remaining < duration ? "Resume" : "Start focus";
+  }
+  function stop() {
+    clearInterval(interval);
+    interval = null;
+  }
+  function update() {
+    remaining = Math.max(0, deadline - Date.now());
+    if (!remaining) stop();
+    render();
+  }
+  function reset() {
+    stop();
+    remaining = duration;
+    render();
+  }
+  start.onclick = () => {
+    if (interval) {
+      stop();
+    } else {
+      deadline = Date.now() + (remaining || duration);
+      interval = setInterval(update, 250);
+    }
+    update();
+  };
+  document.querySelector("#reset").onclick = reset;
+  for (const choice of choices) {
+    choice.onclick = () => {
+      if (choice.getAttribute("aria-pressed") === "true") return;
+      for (const button of choices) button.setAttribute("aria-pressed", button === choice);
+      duration = parseInt(choice.textContent, 10) * 60000;
+      reset();
+    };
+  }
+</script>
+</html>
