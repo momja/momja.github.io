@@ -12,3 +12,8 @@ cp -r rss.xml static/rss.xml
 
 echo "Website is published locally at file://$(dirname $(realpath "$0"))/static/index.html"
 mkdir -p static/exhibit_landing/art && cp src/exhibit_landing/art/exhibit.svg static/exhibit_landing/art/
+cp src/exhibit_landing/focus.html static/exhibit_landing/focus.html
+# The organization transfer moved the second project site off dizzard.net too.
+mkdir -p static/jigsmith_landing/art
+cp -R static/exhibit_landing/. static/jigsmith_landing/
+cp src/exhibit_landing/art/exhibit.svg static/jigsmith_landing/art/jigsmith-favicon.svg
