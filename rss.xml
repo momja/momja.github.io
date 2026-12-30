@@ -1,5 +1,30 @@
 <?xml version="1.0" encoding="utf-8"?>
-<rss version="2.0"><channel><title>Dizzard's RSS Feed</title><link>http://dizzard.net/</link><image><url>http://dizzard.net/images/favicon.png</url><title>Dizzard's RSS Feed</title><link>http://dizzard.net/</link></image><description>Latest Articles from Max Omdal (dizzard.net)</description><lastBuildDate>Wed, 28 Oct 2026 00:00:00 -0000</lastBuildDate><item><title>Crafting Software Can Be As Accessible As Design</title><link>http://dizzard.net/articles/software_like_graphic_design/article.html</link><description>&lt;![CDATA[&lt;h1&gt;Crafting Software Can Be As Accessible As Design&lt;/h1&gt;
+<rss version="2.0"><channel><title>Dizzard's RSS Feed</title><link>http://dizzard.net/</link><image><url>http://dizzard.net/images/favicon.png</url><title>Dizzard's RSS Feed</title><link>http://dizzard.net/</link></image><description>Latest Articles from Max Omdal (dizzard.net)</description><lastBuildDate>Tue, 29 Dec 2026 00:00:00 -0000</lastBuildDate><item><title>Exhibit is now Jigsmith (and in beta!)</title><link>http://dizzard.net/articles/exhibit_is_now_jigsmith/article.html</link><description>&lt;![CDATA[&lt;h1&gt;Exhibit is now Jigsmith (and in beta!)&lt;/h1&gt;
+
+&lt;p&gt;I've been building a piece of software I'm calling a "personal apps platform" for several months now. I originally named it &lt;em&gt;Exhibit&lt;/em&gt;, inspired by the diverse installations found in museum galleries. I though the name was well suited because &lt;em&gt;Exhibit&lt;/em&gt; was all about collecting many "artifacts" that helped you work better.&lt;/p&gt;
+
+&lt;p&gt;The name had started to grow sour in my mind as I was repeatedly reminded the "personal apps platform" was all about &lt;em&gt;using&lt;/em&gt; the software you built. &lt;em&gt;Exhibit&lt;/em&gt; made it sound like these things were made to be encased in glass and left to be oggled at from afar. Oh – and also the domain name "exhibit.io" was $30k.&lt;/p&gt;
+
+&lt;p&gt;So I moved on to something else. I'm a hobbyist woodworker, and often while working in a shop you find yourself in need of a tool to aid your workholding that cannot easily be purchased. Sometimes it's something you would like to use every build. Sometimes, you need a tool for a singular purpose on one build. Often, woodworkers find themselves building these in their shops before they proceed to the real project.&lt;/p&gt;
+
+&lt;p&gt;These objects are called Jigs. They help you build faster, better, safer. My "personal apps platform" is all about crafting and using tools that guide your work. So I've settled on the apt name &lt;em&gt;&lt;a href="https://jigsmith.io"&gt;Jigsmith&lt;/a&gt;.&lt;/em&gt; Oh – and the domain name "&lt;a href="https://jigsmith.io"&gt;jigsmith.io&lt;/a&gt;" was available at a reasonable price.&lt;/p&gt;
+
+&lt;p&gt;With &lt;em&gt;Jigsmith&lt;/em&gt;, I want to build a place, separate from the model providers, that lets you and agents both interact with your data. I use it to track my spending, make sure I'm drinking enough water, check the news, and – of course – build &lt;em&gt;Jigsmith&lt;/em&gt;. Data sovereignty is important to me, so &lt;em&gt;Jigsmith&lt;/em&gt; has tools to import and export your data easily. Everything that defines your experience is out in the open for you to play around with. For example, this blog post was written in my "&lt;a href="https://app.jigsmith.io/s/2a6dc957-58f2-4a0a-90f2-4dd6bccf61f0"&gt;Draft Studio&lt;/a&gt;" artifact, and below you can see both the artifact, and the data it stores.&lt;/p&gt;
+
+&lt;p&gt;&lt;picture&gt;&lt;source srcset="./screenshot-2026-12-29-at-10-04-28-pm.avif" type="image/avif"&gt;&lt;source srcset="./screenshot-2026-12-29-at-10-04-28-pm.webp" type="image/webp"&gt;&lt;img src="./screenshot-2026-12-29-at-10-04-28-pm.webp" alt="Screenshot 2026-12-29 at 10.04.28 PM"&gt;&lt;/picture&gt;&lt;/p&gt;
+
+&lt;p&gt;Agents can see and interact with these too. Artifacts can define a set of functions that define high-level actions within the artifact. This might be something like "start new draft" or "publish". Agents can &lt;em&gt;also&lt;/em&gt; modify artifacts. So you can gradually improve your tools or adapt them to your changing workstyles, or sometimes you just want to &lt;a href="https://www.reddit.com/r/unixporn/comments/3iy3wd/stupid_question_what_is_ricing/"&gt;rice&lt;/a&gt; your workspace. It's very flexible.&lt;/p&gt;
+
+&lt;p&gt;If you are familiar with &lt;a href="https://claude.com/features/artifacts"&gt;Claude Artifacts&lt;/a&gt; or &lt;a href="https://chatgpt.com/features/space/"&gt;ChatGPT spaces&lt;/a&gt;, there is a lot of overlap. But &lt;em&gt;Jigsmith&lt;/em&gt; is provider agnostic and open source (and more fun and flexible IMO). It also has a deny-by-default security policy, but gives you much more control over progressively adding access to different connections and resources.&lt;/p&gt;
+
+&lt;p&gt;If you'd like to try it out or follow along, check out the site. If you're already sold, visit &lt;a href="https://app.jigsmith.io"&gt;app.jigsmith.io&lt;/a&gt; to take the beta for a spin. It is also completely &lt;a href="https://github.com/Jigsmith/Jigsmith"&gt;open-source and self-hostable&lt;/a&gt;.&lt;/p&gt;
+
+&lt;p&gt;&lt;picture&gt;&lt;source srcset="./jigsmith-social-preview-light.avif" type="image/avif"&gt;&lt;source srcset="./jigsmith-social-preview-light.webp" type="image/webp"&gt;&lt;img src="./jigsmith-social-preview-light.webp" alt="jigsmith-social-preview-light"&gt;&lt;/picture&gt;&lt;/p&gt;
+
+&lt;hr /&gt;
+
+&lt;p&gt;All em-dashes my own :)&lt;/p&gt;
+]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Tue, 29 Dec 2026 00:00:00 -0000</pubDate><guid isPermaLink="false">46</guid></item><item><title>Crafting Software Can Be As Accessible As Design</title><link>http://dizzard.net/articles/software_like_graphic_design/article.html</link><description>&lt;![CDATA[&lt;h1&gt;Crafting Software Can Be As Accessible As Design&lt;/h1&gt;
 
 &lt;p&gt;I was reading this old &lt;a href="https://replit.com/news/funding-announcement"&gt;funding announcement&lt;/a&gt; from Replit. I'm not sure why, don't ask.&lt;/p&gt;
 
@@ -1188,14 +1213,7 @@ But hey if you keep atomic notes (which I &lt;em&gt;totally definitely&lt;/em&gt
 &lt;ul&gt;
 &lt;li&gt;&lt;a href="https://kguttag.com/"&gt;Karl Guttag&lt;/a&gt;&lt;/li&gt;
 &lt;/ul&gt;
-]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Tue, 27 Dec 2022 00:00:00 -0000</pubDate><guid isPermaLink="false">9</guid></item><item><title>I'm Counting Goats!</title><link>http://dizzard.net/articles/goatcounter/goatcounter.html</link><description>&lt;![CDATA[&lt;h1&gt;I'm Counting Goats!&lt;/h1&gt;
-
-&lt;p&gt;Queue “I’ll be watching you” by The Police, because I’m now spying on all the viewers of this blog!&lt;/p&gt;
-
-&lt;p&gt;Just kidding. Well, sort of. I wanted to have some metric of how many people are viewing my blog, not because I’m going to sell ad space, or leverage that information for some other malicious reason. I just wanted to know if anyone reads it! And like I said, to respect my readers’ privacy, I wanted to take as little data as possible. That’s why I decided to use &lt;a href="https://www.goatcounter.com/"&gt;GoatCounter&lt;/a&gt;. It keeps a count of when someone’s checking out my site, but it’s not tracking all the personal data that google analytics is going to.&lt;/p&gt;
-
-&lt;p&gt;It was super easy to set up, you can inspect this page and see the script yourself. It’s just one line :).&lt;/p&gt;
-]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Wed, 21 Dec 2022 00:00:00 -0000</pubDate><guid isPermaLink="false">8</guid></item><item><title>Thoughts on Hackerspaces</title><link>http://dizzard.net/articles/hackerspaces/hackerspaces_to_me.html</link><description>&lt;![CDATA[&lt;h1&gt;Thoughts on Hackerspaces&lt;/h1&gt;
+]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Tue, 27 Dec 2022 00:00:00 -0000</pubDate><guid isPermaLink="false">9</guid></item><item><title>Thoughts on Hackerspaces</title><link>http://dizzard.net/articles/hackerspaces/hackerspaces_to_me.html</link><description>&lt;![CDATA[&lt;h1&gt;Thoughts on Hackerspaces&lt;/h1&gt;
 
 &lt;p&gt;What is a &lt;a href="https://hackerspaces.org/"&gt;hackerspace&lt;/a&gt; to me?&lt;/p&gt;
 
@@ -1212,6 +1230,13 @@ But hey if you keep atomic notes (which I &lt;em&gt;totally definitely&lt;/em&gt
 &lt;p&gt;The hackerspace fits into a theme I've been exploring this past year and I have to write more about as I continue exploring it in 2023. I'm not yet sure how to group these thoughts together, but it circles around some of the ideas I see in socialism, anarchism, communism in a general sense and more specifically third spaces, cohousing, community centers, resource sharing, donation circles, free and open source software, decentralized networks, and the small web. I'll try to share more. I think I need to sort some of these thoughts out, but I just want to find ways for people to share more, because I think it's good for us psychologically and it reduces waste.&lt;/p&gt;
 
 &lt;p&gt;Happy Holidays, see you in the new year 🥳!&lt;/p&gt;
+]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Wed, 21 Dec 2022 00:00:00 -0000</pubDate><guid isPermaLink="false">8</guid></item><item><title>I'm Counting Goats!</title><link>http://dizzard.net/articles/goatcounter/goatcounter.html</link><description>&lt;![CDATA[&lt;h1&gt;I'm Counting Goats!&lt;/h1&gt;
+
+&lt;p&gt;Queue “I’ll be watching you” by The Police, because I’m now spying on all the viewers of this blog!&lt;/p&gt;
+
+&lt;p&gt;Just kidding. Well, sort of. I wanted to have some metric of how many people are viewing my blog, not because I’m going to sell ad space, or leverage that information for some other malicious reason. I just wanted to know if anyone reads it! And like I said, to respect my readers’ privacy, I wanted to take as little data as possible. That’s why I decided to use &lt;a href="https://www.goatcounter.com/"&gt;GoatCounter&lt;/a&gt;. It keeps a count of when someone’s checking out my site, but it’s not tracking all the personal data that google analytics is going to.&lt;/p&gt;
+
+&lt;p&gt;It was super easy to set up, you can inspect this page and see the script yourself. It’s just one line :).&lt;/p&gt;
 ]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Wed, 21 Dec 2022 00:00:00 -0000</pubDate><guid isPermaLink="false">7</guid></item><item><title>Deploy Github Pages with Jinja and Github Actions</title><link>http://dizzard.net/articles/gh-pages/Deploy%20Github%20Pages%20with%20Jinja%20and%20Github%20Actions.html</link><description>&lt;![CDATA[&lt;h1&gt;Deploy Github Pages with Jinja and GH Actions&lt;/h1&gt;
 
 &lt;p&gt;This blog, like many others is hosted on &lt;a href="https://pages.github.com/"&gt;Github Pages&lt;/a&gt;. Github Pages is a great (and free) way to post small static sites like personal websites. The annoying thing is that you have to push build code that would &lt;em&gt;usually&lt;/em&gt; be included in your &lt;code class="codeblock"&gt;.gitignore&lt;/code&gt; file. So if you don't want to have to build your site locally, and include the build files in your repository, there is an option for you that leverages Github Actions.&lt;/p&gt;
