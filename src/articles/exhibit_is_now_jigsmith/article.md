@@ -6,6 +6,8 @@ publish_date: 2026-12-29
 
 # Exhibit is now Jigsmith (and in beta!)
 
+![The Exhibit logo and name animating into Jigsmith](./exhibit-to-jigsmith-name.gif)
+
 I've been building a piece of software I'm calling a "personal apps platform" for several months now. I originally named it *Exhibit*, inspired by the diverse installations found in museum galleries. I though the name was well suited because *Exhibit* was all about collecting many "artifacts" that helped you work better.
 
 The name had started to grow sour in my mind as I was repeatedly reminded the "personal apps platform" was all about *using* the software you built. *Exhibit* made it sound like these things were made to be encased in glass and left to be oggled at from afar. Oh – and also the domain name "exhibit.io" was $30k.
@@ -23,8 +25,6 @@ Agents can see and interact with these too. Artifacts can define a set of functi
 If you are familiar with [Claude Artifacts](https://claude.com/features/artifacts) or [ChatGPT spaces](https://chatgpt.com/features/space/), there is a lot of overlap. But *Jigsmith* is provider agnostic and open source (and more fun and flexible IMO). It also has a deny-by-default security policy, but gives you much more control over progressively adding access to different connections and resources.
 
 If you'd like to try it out or follow along, check out the site. If you're already sold, visit [app.jigsmith.io](https://app.jigsmith.io) to take the beta for a spin. It is also completely [open-source and self-hostable](https://github.com/Jigsmith/Jigsmith).
-
-![jigsmith-social-preview-light](./jigsmith-social-preview-light.png)
 
 ---
 
