@@ -1,6 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <rss version="2.0"><channel><title>Dizzard's RSS Feed</title><link>http://dizzard.net/</link><image><url>http://dizzard.net/images/favicon.png</url><title>Dizzard's RSS Feed</title><link>http://dizzard.net/</link></image><description>Latest Articles from Max Omdal (dizzard.net)</description><lastBuildDate>Tue, 29 Dec 2026 00:00:00 -0000</lastBuildDate><item><title>Exhibit is now Jigsmith (and in beta!)</title><link>http://dizzard.net/articles/exhibit_is_now_jigsmith/article.html</link><description>&lt;![CDATA[&lt;h1&gt;Exhibit is now Jigsmith (and in beta!)&lt;/h1&gt;
 
+&lt;p&gt;&lt;picture&gt;&lt;source srcset="./exhibit-to-jigsmith-name.avif" type="image/avif"&gt;&lt;source srcset="./exhibit-to-jigsmith-name.webp" type="image/webp"&gt;&lt;img src="./exhibit-to-jigsmith-name.gif" alt="The Exhibit logo and name animating into Jigsmith"&gt;&lt;/picture&gt;&lt;/p&gt;
+
 &lt;p&gt;I've been building a piece of software I'm calling a "personal apps platform" for several months now. I originally named it &lt;em&gt;Exhibit&lt;/em&gt;, inspired by the diverse installations found in museum galleries. I though the name was well suited because &lt;em&gt;Exhibit&lt;/em&gt; was all about collecting many "artifacts" that helped you work better.&lt;/p&gt;
 
 &lt;p&gt;The name had started to grow sour in my mind as I was repeatedly reminded the "personal apps platform" was all about &lt;em&gt;using&lt;/em&gt; the software you built. &lt;em&gt;Exhibit&lt;/em&gt; made it sound like these things were made to be encased in glass and left to be oggled at from afar. Oh – and also the domain name "exhibit.io" was $30k.&lt;/p&gt;
@@ -18,8 +20,6 @@
 &lt;p&gt;If you are familiar with &lt;a href="https://claude.com/features/artifacts"&gt;Claude Artifacts&lt;/a&gt; or &lt;a href="https://chatgpt.com/features/space/"&gt;ChatGPT spaces&lt;/a&gt;, there is a lot of overlap. But &lt;em&gt;Jigsmith&lt;/em&gt; is provider agnostic and open source (and more fun and flexible IMO). It also has a deny-by-default security policy, but gives you much more control over progressively adding access to different connections and resources.&lt;/p&gt;
 
 &lt;p&gt;If you'd like to try it out or follow along, check out the site. If you're already sold, visit &lt;a href="https://app.jigsmith.io"&gt;app.jigsmith.io&lt;/a&gt; to take the beta for a spin. It is also completely &lt;a href="https://github.com/Jigsmith/Jigsmith"&gt;open-source and self-hostable&lt;/a&gt;.&lt;/p&gt;
-
-&lt;p&gt;&lt;picture&gt;&lt;source srcset="./jigsmith-social-preview-light.avif" type="image/avif"&gt;&lt;source srcset="./jigsmith-social-preview-light.webp" type="image/webp"&gt;&lt;img src="./jigsmith-social-preview-light.webp" alt="jigsmith-social-preview-light"&gt;&lt;/picture&gt;&lt;/p&gt;
 
 &lt;hr /&gt;
 
@@ -402,7 +402,14 @@ I’ve found many dressers on the street (I think this is the third one I’ve b
 
 &lt;p&gt;&lt;picture&gt;&lt;source srcset="IMG_3585.avif" type="image/avif"&gt;&lt;source srcset="IMG_3585.webp" type="image/webp"&gt;&lt;img src="IMG_3585.webp" alt="IMG_3585.jpeg"&gt;&lt;/picture&gt;
 You can still see some corners where I didn't get all the paint off.&lt;/p&gt;
-]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Mon, 17 Feb 2025 00:00:00 -0000</pubDate><guid isPermaLink="false">34</guid></item><item><title>Oh Blogging, What a Bother!</title><link>http://dizzard.net/articles/oh_blogging_what_a_bother/article.html</link><description>&lt;![CDATA[&lt;h1&gt;Oh Blogging, What a Bother!&lt;/h1&gt;
+]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Mon, 17 Feb 2025 00:00:00 -0000</pubDate><guid isPermaLink="false">34</guid></item><item><title>I Made a Sign</title><link>http://dizzard.net/articles/signage/article.html</link><description>&lt;![CDATA[&lt;h1&gt;I Made a Sign&lt;/h1&gt;
+
+&lt;p&gt;&lt;picture&gt;&lt;source srcset="http://dizzard.net/images/sign.avif" type="image/avif"&gt;&lt;source srcset="http://dizzard.net/images/sign.webp" type="image/webp"&gt;&lt;img src="http://dizzard.net/images/sign.webp" alt=""&gt;&lt;/picture&gt;&lt;/p&gt;
+
+&lt;p&gt;I made a sign! It has LED lighting inside it, I haven't figured out how to power it safely while it's outside though. That might have to wait until I can seek help from a professional.&lt;/p&gt;
+
+&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/cvlFr1VB9fk?si=gnbmLnTdTNfr9gea" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
+]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Wed, 29 Jan 2025 00:00:00 -0000</pubDate><guid isPermaLink="false">33</guid></item><item><title>Oh Blogging, What a Bother!</title><link>http://dizzard.net/articles/oh_blogging_what_a_bother/article.html</link><description>&lt;![CDATA[&lt;h1&gt;Oh Blogging, What a Bother!&lt;/h1&gt;
 
 &lt;p&gt;Sometimes, I'm not so certain if I enjoy blogging, or if I enjoy the &lt;em&gt;idea&lt;/em&gt; of blogging. I know I like making things, both physical and digital, I know I like reading blogs, so why would I &lt;em&gt;not&lt;/em&gt; enjoy blogging? I'm not sure, but I'm starting to question it. Maybe what I really need is time away from screens after a day job spent in front of them. It's also been an awfully busy start to 2025, with some stressful national politics.&lt;/p&gt;
 
@@ -411,13 +418,6 @@ You can still see some corners where I didn't get all the paint off.&lt;/p&gt;
 &lt;p&gt;I'm just not sure. And maybe that's OK too! I'm still here writing something, aren't I? What I really think I would like to have on this blog is documentation of the &lt;em&gt;in-real-life&lt;/em&gt; things I've built. I see two great benefits to this. The first being a personal log of my creations, a way to reflect and consider how the quality and complexity of projects I take on changes and grows. The other is being able to hopefully inspire others to build things themselves! I see a lot of blogs about digital technology, photography, current events, and sometimes art. What about the makerspace movement? What about everyone's own personal &lt;a href="https://hackaday.com/"&gt;Hackadays&lt;/a&gt;. That's the type of blog I'd like to read more of. There's plenty of YouTube channels in that vein, but I don't need any more video in my life! I don't need to tell you, dear reader, that YouTube and blogging are far from the same thing.&lt;/p&gt;
 
 &lt;p&gt;Do you have any blogs to recommend to me?&lt;/p&gt;
-]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Wed, 29 Jan 2025 00:00:00 -0000</pubDate><guid isPermaLink="false">33</guid></item><item><title>I Made a Sign</title><link>http://dizzard.net/articles/signage/article.html</link><description>&lt;![CDATA[&lt;h1&gt;I Made a Sign&lt;/h1&gt;
-
-&lt;p&gt;&lt;picture&gt;&lt;source srcset="http://dizzard.net/images/sign.avif" type="image/avif"&gt;&lt;source srcset="http://dizzard.net/images/sign.webp" type="image/webp"&gt;&lt;img src="http://dizzard.net/images/sign.webp" alt=""&gt;&lt;/picture&gt;&lt;/p&gt;
-
-&lt;p&gt;I made a sign! It has LED lighting inside it, I haven't figured out how to power it safely while it's outside though. That might have to wait until I can seek help from a professional.&lt;/p&gt;
-
-&lt;iframe width="560" height="315" src="https://www.youtube.com/embed/cvlFr1VB9fk?si=gnbmLnTdTNfr9gea" title="YouTube video player" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen&gt;&lt;/iframe&gt;
 ]]&gt;</description><dc:creator xmlns:dc="http://purl.org/dc/elements/1.1/">Maxwell Omdal</dc:creator><pubDate>Wed, 29 Jan 2025 00:00:00 -0000</pubDate><guid isPermaLink="false">32</guid></item><item><title>Blog Challenge</title><link>http://dizzard.net/articles/blog_challenge/article.html</link><description>&lt;![CDATA[&lt;p&gt;I was inspired by other bloggers to share my answers to the &lt;a href="https://blog.avas.space/bear-blog-challenge/"&gt;bear blog questions&lt;/a&gt; (&lt;a href="https://kevquirk.com/blog/blog-questions-challenge"&gt;Adapted by Kev&lt;/a&gt;). So here are my responses.&lt;/p&gt;
 
 &lt;h2&gt;Why did you start blogging in the first place?&lt;/h2&gt;
